@@ -7,7 +7,7 @@
 ### 💻 Building things with JavaScript, TypeScript, and C++  
 ### 🌱 Currently exploring and rediscovering solid backend principles
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sundaresan-Karunakaran&show_icons=true&theme=outrun)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sundaresan-Karunakaran&show_icons=true&theme=outrun)
 
 ### 🛠️ Tech Stack  
 Python, C++, JavaScript, TypeScript, React, NestJS, SQLAlchemy, Qt, Linux, Bash, PostgreSQL - AWS (Lambda, API Gateway, EC2), MongoDB, Neo4j, CI/CD (GitHub Actions), SBOM (Syft, Grype), Web Application Security, Full-Stack Web Development
