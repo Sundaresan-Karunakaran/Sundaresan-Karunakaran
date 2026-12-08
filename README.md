@@ -12,7 +12,7 @@
 ### 🛠️ Tech Stack  
 Python, C++, JavaScript, TypeScript, React, NestJS, SQLAlchemy, Qt, Linux, Bash, PostgreSQL - AWS (Lambda, API Gateway, EC2), MongoDB, Neo4j, CI/CD (GitHub Actions), SBOM (Syft, Grype), Web Application Security, Full-Stack Web Development
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,nextjs,nodejs,flask,django,mongodb,docker,linux,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,flask,fastapi,mongodb,docker,linux,git,aws,bash)](https://skillicons.dev)
 
 
 
