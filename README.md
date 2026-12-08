@@ -5,15 +5,14 @@
 
 ### 🚀 Full-Stack Developer | Passionate about Web Development & Formal Verification  
 ### 💻 Building things with JavaScript, TypeScript, and C++  
-### 🌱 Currently exploring formal verification and its applications in software engineering  
+### 🌱 Currently exploring and rediscovering solid backend principles
 
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sundaresan-Karunakaran&show_icons=true&theme=outrun)
 
 ### 🛠️ Tech Stack  
-- **Frontend:** React, Next.js  
-- **Backend:** Node.js, NestJS, Flask, Django  
-- **Databases:** MongoDB, SQL  
-- **Other:** Docker, Linux, Git, CI/CD  
+Python, C++, JavaScript, TypeScript, React, NestJS, SQLAlchemy, Qt, Linux, Bash, PostgreSQL
+- AWS (Lambda, API Gateway, EC2), MongoDB, Neo4j, CI/CD (GitHub Actions), SBOM (Syft, Grype),
+Web Application Security, Full-Stack Web Development
 
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,react,nextjs,nodejs,flask,django,mongodb,docker,linux,git)](https://skillicons.dev)
 
